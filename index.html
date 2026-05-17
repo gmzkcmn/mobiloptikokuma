@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Optik Proje | Mobil Optik Okuma Deneyimi</title>
+    <meta
+      name="description"
+      content="Optik Proje mobil uygulamasının web tanıtımı: optik form okuma, ders yönetimi, cevap anahtarı, kayıtlı sınavlar ve Excel aktarımı."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="transition-lens" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#anasayfa" aria-label="Optik Proje ana sayfa">
+        <span class="brand-icon">
+          <span></span>
+        </span>
+        <span>Optik Proje</span>
+      </a>
+      <nav class="nav" aria-label="Ana menü">
+        <a href="#anasayfa">Ana Sayfa</a>
+        <a href="#ekranlar">Ekranlar</a>
+        <a href="#is-akisi">İş Akışı</a>
+        <a href="#raporlar">Raporlar</a>
+        <a class="nav-action" href="#demo">Demo İste</a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="Menüyü aç" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="anasayfa">
+      <section class="hero">
+        <div class="optic-grid" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">Mobil optik okuma uygulaması</p>
+          <h1>Optik formları tara, değerlendir, kayıtları tek panelden yönet.</h1>
+          <p class="hero-text">
+            Mobil uygulamadaki ana menü, sınav ayarları, cevap anahtarı, dersler, kayıtlı sınavlar
+            ve Excel aktarımı ekranları web sitesinde daha güçlü bir tanıtım deneyimine dönüştürüldü.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#ekranlar">Ekranları Gör</a>
+            <a class="button ghost" href="#is-akisi">Akışı İncele</a>
+          </div>
+          <div class="quick-stats" aria-label="Öne çıkan değerler">
+            <div>
+              <strong>14+</strong>
+              <span>Kayıtlı sınav</span>
+            </div>
+            <div>
+              <strong>200</strong>
+              <span>Soruya kadar</span>
+            </div>
+            <div>
+              <strong>Excel</strong>
+              <span>Hazır aktarım</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label="Optik Proje uygulama önizlemesi">
+          <div class="scan-halo"></div>
+          <div class="phone main-phone">
+            <div class="phone-speaker"></div>
+            <div class="phone-screen app-home">
+              <div class="mobile-status">
+                <span>15:03</span>
+                <i></i>
+              </div>
+              <div class="mobile-hero">
+                <small>Optik Proje</small>
+                <strong>14 kayıtlı sınav hazır</strong>
+              </div>
+              <div class="mobile-card action-stack">
+                <button>Optik Oku</button>
+                <button>Dersler</button>
+                <button>Kaydedilen Sınavlar</button>
+                <button>Excel'e Aktar</button>
+              </div>
+            </div>
+          </div>
+          <div class="floating-panel focus-panel">
+            <span class="pulse-dot"></span>
+            Form bulundu. Fotoğraf üzerinden okunuyor...
+          </div>
+          <div class="floating-panel result-panel">
+            <strong>D:15 Y:35</strong>
+            <span>Sonuç anında hazır</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="ekranlar" class="section screens-section">
+        <div class="section-head">
+          <p class="eyebrow">Mobil ekranlara göre yenilendi</p>
+          <h2>Uygulama sayfaları web sitesinde canlı bir vitrine dönüştü.</h2>
+          <p>
+            Kartlara tıklayarak telefon önizlemesini değiştir. Her geçişte optik okuyucunun
+            tarama çizgisinden ilham alan kısa bir animasyon çalışır.
+          </p>
+        </div>
+
+        <div class="screen-lab">
+          <div class="screen-menu" role="list" aria-label="Uygulama ekranları">
+            <button class="screen-tab active" type="button" data-screen="splash">
+              <span>01</span>
+              Açılış
+            </button>
+            <button class="screen-tab" type="button" data-screen="home">
+              <span>02</span>
+              Ana Menü
+            </button>
+            <button class="screen-tab" type="button" data-screen="settings">
+              <span>03</span>
+              Sınav Ayarları
+            </button>
+            <button class="screen-tab" type="button" data-screen="answer">
+              <span>04</span>
+              Cevap Anahtarı
+            </button>
+            <button class="screen-tab" type="button" data-screen="lessons">
+              <span>05</span>
+              Dersler
+            </button>
+            <button class="screen-tab" type="button" data-screen="saved">
+              <span>06</span>
+              Kaydedilen Sınavlar
+            </button>
+            <button class="screen-tab" type="button" data-screen="excel">
+              <span>07</span>
+              Excel'e Aktar
+            </button>
+            <button class="screen-tab" type="button" data-screen="camera">
+              <span>08</span>
+              Optik Tarama
+            </button>
+          </div>
+
+          <div class="preview-wrap">
+            <div class="phone preview-phone">
+              <div class="phone-speaker"></div>
+              <div id="phone-preview" class="phone-screen app-splash">
+                <div class="android-status"><span>15:03</span><i></i></div>
+                <div class="splash-center">
+                  <span class="splash-logo"></span>
+                  <strong>Optik Proje</strong>
+                  <em>Hızlı · Şık · Güvenilir</em>
+                  <small>Optik formları kolayca tara ve değerlendir</small>
+                </div>
+                <div class="android-nav"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="preview-copy">
+              <p class="eyebrow">Seçili ekran</p>
+              <h3 id="screen-title">Açılış Deneyimi</h3>
+              <p id="screen-text">
+                Açılış ekranı, uygulamadaki gerçek ilk izlenime daha yakın olacak şekilde optik
+                form fotoğrafı, koyu perde, merkez ikon ve net marka metniyle yenilendi.
+              </p>
+              <ul id="screen-points" class="feature-list">
+                <li>Fotoğraf üzerinde yumuşak karartma ile metin okunabilirliği korunur.</li>
+                <li>Mavi optik halka katmanı uygulamanın tarama hissini güçlendirir.</li>
+                <li>İkon, başlık ve açıklama gerçek mobil splash ekranına yakın yerleştirildi.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="is-akisi" class="workflow">
+        <div class="section-head">
+          <p class="eyebrow">Uçtan uca akış</p>
+          <h2>Öğretmenin beklediği tüm işlemler tek ritimde ilerler.</h2>
+        </div>
+        <div class="workflow-line" aria-hidden="true"></div>
+        <div class="workflow-grid">
+          <article>
+            <span>1</span>
+            <h3>Dersi oluştur</h3>
+            <p>Ders adı, hoca adı, sınav türü ve soru sayısı girilir.</p>
+          </article>
+          <article>
+            <span>2</span>
+            <h3>Anahtarı hazırla</h3>
+            <p>A, B, C, D, E seçenekleri baloncuk düzeninde işaretlenir.</p>
+          </article>
+          <article>
+            <span>3</span>
+            <h3>Optiği tara</h3>
+            <p>Kamera formu yakalar, köşe işaretleriyle hizalama netleşir.</p>
+          </article>
+          <article>
+            <span>4</span>
+            <h3>Sonucu aktar</h3>
+            <p>Kayıtlar güncellenir, silinir veya Excel formatında dışa aktarılır.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="raporlar" class="analytics">
+        <div>
+          <p class="eyebrow">Kayıt ve analiz</p>
+          <h2>Kayıtlı sınavlar artık yalnızca liste değil, okunabilir bir sonuç merkezi.</h2>
+          <p>
+            Öğrenci adı, okul numarası, sınav türü, doğru, yanlış, boş ve puan bilgileri kart
+            düzeninde ayrışır. Detay bölümünde her sorunun öğrenci cevabı ve doğru cevabı izlenir.
+          </p>
+        </div>
+        <div class="report-board">
+          <div class="report-toolbar">
+            <button>Güncelle</button>
+            <button>Sil</button>
+          </div>
+          <article class="result-card selected">
+            <span></span>
+            <div>
+              <strong>ESMA ŞENTÜRK</strong>
+              <small>MAZERET | D:3 Y:15 B:2 G:0</small>
+            </div>
+            <b>3</b>
+          </article>
+          <article class="result-card">
+            <span></span>
+            <div>
+              <strong>ALI AY</strong>
+              <small>ARA SINAV | D:4 Y:16 B:0 G:0</small>
+            </div>
+            <b>4</b>
+          </article>
+          <div class="answer-detail">
+            <h3>Detay</h3>
+            <p>1. soru | Öğrenci: E | Doğru: A | Yanlış</p>
+            <p>6. soru | Öğrenci: A | Doğru: A | Doğru</p>
+            <p>9. soru | Öğrenci: B | Doğru: A | Yanlış</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="demo" class="cta">
+        <div class="cta-orbit" aria-hidden="true"></div>
+        <p class="eyebrow">Daha kapsamlı web sunumu</p>
+        <h2>Optik Proje için mobil uygulamayla aynı dili konuşan, daha modern bir tanıtım sitesi.</h2>
+        <p>
+          Tasarım; optik form baloncukları, kamera hizalama çizgileri, mercek geçişleri ve
+          uygulamadaki turuncu-mavi-yeşil aksiyon renkleriyle genişletildi.
+        </p>
+        <div class="hero-actions center">
+          <a class="button primary" href="#ekranlar">Tekrar İncele</a>
+          <a class="button ghost" href="mailto:yesimisik572@gmail.com,gmzkcmn@gmail.com">Demo Talep Et</a>
+        </div>
+        <div class="contact-grid" aria-label="İletişim bilgileri">
+          <article class="contact-card">
+            <span>İletişim</span>
+            <strong>Yeşim Işık</strong>
+            <a href="mailto:yesimisik572@gmail.com">yesimisik572@gmail.com</a>
+          </article>
+          <article class="contact-card">
+            <span>İletişim</span>
+            <strong>Gamze Koçman</strong>
+            <a href="mailto:gmzkcmn@gmail.com">gmzkcmn@gmail.com</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 Optik Proje</span>
+      <span>Hızlı, şık, güvenilir mobil optik okuma deneyimi</span>
+      <strong>Yakında Play Store'da</strong>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
